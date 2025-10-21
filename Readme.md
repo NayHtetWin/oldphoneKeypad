@@ -33,8 +33,8 @@ The application maps numeric inputs to letters. Repeated presses of the same key
 ### Clone and Build
 ```bash
 # Clone the repository
-git clone <repo-url>
-cd MyOldPhoneSolution
+git clone https://github.com/NayHtetWin/oldphoneKeypad.git
+cd oldphoneKeypad
 
 # Restore dependencies
 dotnet restore
@@ -52,14 +52,14 @@ dotnet run
 **Example Usage**
 
 --- Old Phone Pad Simulator ---
-Enter your key presses (e.g., 4433555 555666#)
-Type 'exit' or press Enter to quit.
-Input: 33#
-Output: E
-Input: 4433555 555666#
-Output: HELLO
-Input: 8 88777444666664#
-Output: TURING
+* Enter your key presses (e.g., 4433555 555666#)
+* Type 'exit' or press Enter to quit.
+* Input: 33#
+* Output: E
+* Input: 4433555 555666#
+* Output: HELLO
+* Input: 8 88777444666664#
+* Output: TURING
 
 ### Run Tests
 ```bash
