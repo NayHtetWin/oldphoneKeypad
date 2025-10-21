@@ -25,29 +25,47 @@ The application maps numeric inputs to letters. Repeated presses of the same key
   * **`*` (Backspace):** Deletes the last character in the current sequence. If the current sequence is empty, it deletes the last character from the final output.
   * **`     ` (Space):** A space in the input string acts as a pause, committing the previous letter. This allows you to type letters from different keys consecutively.
 
-## How to Run
+## How to Clone and Run
 
-1.  Navigate to the project's folder in your terminal.
-2.  Run the application using the `dotnet run` command:
-    ```bash
-    cd MyOldPhoneApp
-    dotnet run
-    ```
-3.  The program will prompt you for input. Type your key sequence and press Enter.
+### Prerequisites
+- [.NET 9.0 SDK](https://dotnet.microsoft.com/download/dotnet/9.0) or later
 
-**Examples:**
-
-  * **Input:** `33#` **Output:** `E`
-  * **Input:** `227*#` **Output:** `B`
-  * **Input:** `4433555 555666#` **Output:** `HELLO`
-  * **Input:** `8 88777444666*664#` **Output:** `TURING`
-
-## Running Tests
-
-To run the associated unit tests for the project, use the following command at root folder:
-
+### Clone and Build
 ```bash
+# Clone the repository
+git clone <repo-url>
+cd MyOldPhoneSolution
+
+# Restore dependencies
+dotnet restore
+
+# Build the solution
+dotnet build
+```
+
+### Run the Application
+```bash
+cd MyOldPhoneApp
+dotnet run
+```
+
+**Example Usage**
+
+--- Old Phone Pad Simulator ---
+Enter your key presses (e.g., 4433555 555666#)
+Type 'exit' or press Enter to quit.
+Input: 33#
+Output: E
+Input: 4433555 555666#
+Output: HELLO
+Input: 8 88777444666664#
+Output: TURING
+
+### Run Tests
+```bash
+# From the solution root directory
 dotnet test
+
 ```
 
 ## Code Overview
